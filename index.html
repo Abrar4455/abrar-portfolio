@@ -3,8 +3,15 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Abrar — Computer Science & Artificial Intelligence graduate portfolio." />
-  <title>Abrar — AI & Data Portfolio</title>
+  <meta name="description" content="Abrar Albalushi — Computer Science & AI graduate in Muscat, Oman. Power Platform, machine learning, NLP and data." />
+  <title>Abrar Albalushi — AI, Data & Power Platform Portfolio</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23132A52'/%3E%3Ctext x='29' y='45' font-family='Georgia,serif' font-size='38' font-weight='700' fill='%23fff' text-anchor='middle'%3EA%3C/text%3E%3Ccircle cx='49' cy='42' r='5' fill='%23E58FB0'/%3E%3C/svg%3E">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://abrar-portfolio-pa75.vercel.app/">
+  <meta property="og:title" content="Abrar Albalushi — AI, Data & Power Platform">
+  <meta property="og:description" content="Computer Science & AI graduate in Muscat, Oman. Builder of Masar Guidance, OQGN's indoor navigation app. Power Platform, machine learning, NLP and data.">
+  <meta property="og:image" content="https://abrar-portfolio-pa75.vercel.app/assets/og.png">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -179,6 +186,51 @@
       display:grid;gap:6px;font-size:.9rem;color:#e7ecf6;
     }
 
+    .preview-box[hidden]{display:none}
+    @media(max-width:800px){.stats-grid{grid-template-columns:repeat(2,1fr)}.stats{margin-top:0}.pm-body{padding:24px}.pm-cover{height:200px}}
+
+    /* STATS STRIP */
+    .stats{padding:0 0 70px;margin-top:-30px}
+    .stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+    .stat{background:#fff;border:1px solid var(--line);border-radius:18px;padding:22px 22px 20px;box-shadow:0 10px 30px rgba(19,42,82,.05)}
+    .stat b{display:block;font-family:var(--serif);font-size:2.1rem;color:var(--navy);line-height:1}
+    .stat b em{font-style:normal;color:var(--rose2)}
+    .stat span{display:block;margin-top:8px;font-size:.84rem;color:var(--muted);font-weight:600}
+
+    /* ABOUT PHOTO */
+    .portrait{width:min(260px,100%);aspect-ratio:4/5;border-radius:26px;margin-top:22px;overflow:hidden;
+      background:linear-gradient(150deg,#eef3fb,#fbe7ef);border:1px solid var(--line);display:grid;place-items:center;box-shadow:var(--shadow)}
+    .portrait img{width:100%;height:100%;object-fit:cover}
+    .portrait .mono{font-family:var(--serif);font-size:5rem;font-weight:700;color:var(--navy);letter-spacing:-.05em}
+    .portrait .mono i{font-style:normal;color:var(--rose2)}
+
+    /* PROJECT COVERS + MODAL */
+    .project{cursor:pointer;padding:0;width:100%;overflow:hidden;text-align:left;font:inherit;color:inherit}
+    .project:focus-visible{outline:3px solid var(--rose);outline-offset:3px}
+    .cover{height:190px;display:grid;place-items:center;background:linear-gradient(140deg,#eef3fb,#f8eef3);border-bottom:1px solid var(--line);overflow:hidden}
+    .cover svg{width:100%;height:100%}
+    .cover.phone{background:linear-gradient(140deg,#e9efe3,#f4efe2)}
+    .cover.phone img{height:170px;width:auto;border-radius:16px;border:6px solid #1d2733;box-shadow:0 14px 30px rgba(0,0,0,.18);margin-top:30px}
+    .project-body{padding:26px 30px 28px;display:flex;flex-direction:column;flex:1}
+    .project-num{margin-bottom:14px}
+    .more{margin-top:16px;font-size:.8rem;font-weight:700;color:var(--rose2)}
+    dialog.pm{margin:auto;border:0;border-radius:26px;padding:0;width:min(760px,calc(100% - 28px));max-height:calc(100vh - 40px);box-shadow:0 30px 90px rgba(0,0,0,.35);color:var(--ink)}
+    dialog.pm::backdrop{background:rgba(14,33,64,.62);backdrop-filter:blur(4px)}
+    .pm-cover{height:260px;display:grid;place-items:center;background:linear-gradient(140deg,#eef3fb,#f8eef3);overflow:hidden}
+    .pm-cover.phone{background:linear-gradient(140deg,#e9efe3,#f4efe2);height:340px}
+    .pm-cover.phone img{height:310px;width:auto;border-radius:22px;border:8px solid #1d2733;box-shadow:0 18px 40px rgba(0,0,0,.2)}
+    .pm-cover svg{width:100%;height:100%}
+    .pm-body{padding:30px 34px 34px}
+    .pm-body h3{font-size:1.8rem;margin:6px 0 18px}
+    .pm-sec{margin-bottom:16px}
+    .pm-sec h4{font-size:.74rem;letter-spacing:.14em;text-transform:uppercase;color:var(--blue2);margin-bottom:4px}
+    .pm-sec p{font-size:.97rem}
+    .pm-close{position:absolute;top:14px;right:14px;width:40px;height:40px;border-radius:50%;border:0;background:rgba(255,255,255,.92);color:var(--navy);font-size:1.3rem;cursor:pointer;box-shadow:0 4px 14px rgba(0,0,0,.12)}
+    .pm-close:hover{background:var(--rose);color:#fff}
+    .pm-note{font-size:.78rem;color:#8b96a8;margin-top:14px}
+    .btn-cv{border-color:var(--rose2);color:var(--rose2);background:#fff}
+    .btn-cv:hover{background:var(--rose2);color:#fff;transform:translateY(-2px)}
+
     /* FOOTER */
     footer{background:#0e2140;color:#aab9cf;padding:28px 0;font-size:.78rem}
     .footer-inner{display:flex;justify-content:space-between;gap:20px}
@@ -311,12 +363,12 @@ body.cursor-hover .cursor-word{
         <div class="eyebrow">Computer Science × Artificial Intelligence</div>
         <div class="role">AI • Data • Software</div>
         <h1>Hi, I'm <em>Abrar</em>.</h1>
-      <p class="intro">A Computer Science & Artificial Intelligence graduate who enjoys turning language, machine learning and intelligent systems into practical solutions.</p>
+      <p class="intro">A Computer Science & Artificial Intelligence graduate who turns machine learning, data and low-code tools into practical solutions. Currently a Digital Solutions trainee at OQ Gas Networks (OQGN), where I built <strong>Masar Guidance</strong>, the company's live wayfinding app for its new headquarters.</p>
         <div class="actions">
           <a class="btn btn-primary" href="#projects">View my work <span>↗</span></a>
           <a class="btn btn-secondary" href="#contact">Get in touch</a>
         </div>
-     <div class="scroll-note">Based in Muscat, Oman · Open to opportunities</div>
+     <div class="scroll-note">Based in Muscat, Oman · Open to full-time opportunities</div>
       </div>
 
           <div class="hero-art" aria-hidden="true">
@@ -336,6 +388,15 @@ body.cursor-hover .cursor-word{
     </div>
   </section>
 
+  <section class="stats" aria-label="At a glance">
+    <div class="container stats-grid">
+      <div class="stat"><b>3.9<em>/4</em></b><span>GPA · Dean's High Honor List</span></div>
+      <div class="stat"><b>6</b><span>Internships across energy, telecom, AI & banking</span></div>
+      <div class="stat"><b>IEEE</b><span>Published conference paper</span></div>
+      <div class="stat"><b>3</b><span>Competition awards, incl. 2 first places</span></div>
+    </div>
+  </section>
+
   <section class="about" id="about">
     <div class="container">
       <div class="section-head">
@@ -345,16 +406,17 @@ body.cursor-hover .cursor-word{
       <div class="about-grid">
         <div>
           <p class="eyebrow">A little context</p>
-<p>I’m Abrar, a Computer Science Artificial Intelligence graduate based in Muscat, Oman. My interests sit at the intersection of machine learning, NLP and data analysis.</p>
+<p>I’m Abrar, a Computer Science and Artificial Intelligence graduate based in Muscat, Oman. My interests sit at the intersection of machine learning, NLP, data analysis and business automation.</p>
+          <div class="portrait"><span class="mono">A<i>.</i></span></div>
         </div>
         <div class="about-copy">
           <p>I graduated from the Modern College of Business and Science (MCBS) with a <strong>3.9/4.0 GPA</strong> and a place on the <strong>Dean's High Honor List</strong>.</p>
-          <p>Through internships, research and student leadership, I’ve worked across AI evaluation, NLP, dashboards, customer analytics and applied machine learning.</p>
-          <p>I’m currently looking for full-time roles in AI, data and software, while also weighing an offer to begin postgraduate study at the University of Portsmouth.</p>
+          <p>Through internships in the energy, telecom, AI and banking sectors, research and student leadership, I’ve worked across Microsoft Power Platform apps, AI agents, NLP, dashboards, customer analytics and applied machine learning. I’m also a published IEEE researcher and a multi-award hackathon winner.</p>
+          <p>I’m currently looking for a full-time role in AI, data or software, and I’m available to start at short notice.</p>
           <div class="education">
             <small>EDUCATION</small>
             <strong>BSc Computer Science & Artificial Intelligence</strong>
-            <p>Modern College of Business and Science (MCBS), Oman · GPA 3.9/4.0</p>
+            <p>Modern College of Business and Science (MCBS), Oman · Sep 2022 – Aug 2026 · GPA 3.9/4.0 · Dean's High Honor List · Dean's List, six consecutive terms</p>
           </div>
         </div>
       </div>
@@ -366,25 +428,56 @@ body.cursor-hover .cursor-word{
       <div class="section-head">
         <div class="eyebrow">02 — Experience</div>
         <h2>Where I’ve learned by building.</h2>
-        <p>Hands-on experience across enterprise AI, NLP, customer analytics and data storytelling.</p>
+        <p>Hands-on experience across low-code apps, enterprise AI, NLP, customer analytics and data storytelling.</p>
       </div>
                 <div class="timeline">
         <article class="timeline-item">
           <span class="dot"></span>
-          <div class="timeline-meta">Intern, Alternative Energy</div>
-          <h3>OQAE</h3>
-          <div class="company">May 2025 – July 2025 · Supervised by Dima Al Hashar</div>
+          <div class="timeline-meta">Trainee, Digital Solutions (IDS)</div>
+          <h3>OQ Gas Networks (OQGN)</h3>
+          <div class="company">Oct 2026 – Present · Muscat</div>
           <ul>
-            <li>Developed a structured training plan for interns, split into technical and non-technical parts with clear learning points and guided self-study.</li>
-            <li>Reviewed a Steam and Condensate Survey Report, analyzing steam trap failures and common energy losses in utility systems.</li>
-            <li>Studied a Siemens Energy Audit Report, learning how energy conservation measures (ECMs) are prioritized by payback and feasibility, and how ISO 50001 concepts apply in real audits.</li>
+            <li>Sole developer of <strong>Masar Guidance</strong>, OQGN's main indoor navigation app for its new HQ building, now live for all employees via QR code, with a user guide and video guide I produced.</li>
+            <li>Automated the app's data with SharePoint Lists and Power Automate, including Excel bulk uploads and a flow that matches employee IDs to desk assignments.</li>
+          </ul>
+        </article>
+        <article class="timeline-item">
+          <span class="dot"></span>
+          <div class="timeline-meta">Trainee</div>
+          <h3>Zawad Development and Consultancy</h3>
+          <div class="company">Sep 2026 – Oct 2026</div>
+          <ul>
+            <li>Worked on a two-agent AI system: one agent generates business proposals and the other checks their quality.</li>
+            <li>Structured historical proposals (won / pending / lost) into a clean data repository for the agents.</li>
+            <li>Gained introductory experience in Unity, prototyping VR games for Meta Quest 3.</li>
+          </ul>
+        </article>
+        <article class="timeline-item">
+          <span class="dot"></span>
+          <div class="timeline-meta">Trainee</div>
+          <h3>Bank Dhofar</h3>
+          <div class="company">Aug 2026 – Sep 2026</div>
+          <ul>
+            <li>Built a foundational understanding of banking operations and financial services in a professional environment.</li>
+          </ul>
+        </article>
+        <article class="timeline-item">
+          <span class="dot"></span>
+          <div class="timeline-meta">Customer Value Management Trainee</div>
+          <h3>Omantel</h3>
+          <div class="company">Jul 2026 – Aug 2026</div>
+          <ul>
+            <li>Ran a churn-analysis project on a telecom dataset and built an interactive dashboard.</li>
+            <li>Designed a CVM campaign targeting at-risk customers, backed by customer segmentation.</li>
+            <li>Produced a full Omantel-branded presentation of the findings.</li>
+            <li>Assisted with a PowerPoint redesign for the Client Services Department and drafted narration scripts for an AI-voiced animated presentation.</li>
           </ul>
         </article>
         <article class="timeline-item">
           <span class="dot"></span>
           <div class="timeline-meta">AI Department Intern</div>
           <h3>Otech</h3>
-          <div class="company">Supervised by Dr. Haider Al-Lawati</div>
+          <div class="company">Otech (Oman Data Park) · Apr 2026 – Jun 2026 · Supervised by Dr. Haider Al-Lawati</div>
           <ul>
             <li>Benchmarked Otech's Mueen AI enterprise chatbot, reaching <strong>88% accuracy</strong>.</li>
             <li>Built <strong>BrieflyAI</strong>, a document summarizer powered by the Groq API and Llama 3.3 70B.</li>
@@ -395,14 +488,13 @@ body.cursor-hover .cursor-word{
         </article>
         <article class="timeline-item">
           <span class="dot"></span>
-          <div class="timeline-meta">Customer Value Management Trainee </div>
-          <h3>Omantel</h3>
-          <div class="company">Supervised by Asma</div>
+          <div class="timeline-meta">Intern, Alternative Energy</div>
+          <h3>OQAE</h3>
+          <div class="company">May 2025 – Jul 2025 · Supervised by Dima Al Hashar</div>
           <ul>
-            <li>Ran a churn-analysis project on a telecom dataset and built an interactive dashboard.</li>
-            <li>Designed a CVM campaign targeting at-risk customers, backed by customer segmentation.</li>
-            <li>Produced a full Omantel-branded presentation of the findings.</li>
-            <li>Assisted with a PowerPoint redesign for the Client Services Department and drafted narration scripts for an AI-voiced animated presentation.</li>
+            <li>Developed a structured training plan for interns, split into technical and non-technical parts with clear learning points and guided self-study.</li>
+            <li>Reviewed a Steam and Condensate Survey Report, analyzing steam trap failures and common energy losses in utility systems.</li>
+            <li>Studied a Siemens Energy Audit Report, learning how energy conservation measures (ECMs) are prioritized by payback and feasibility, and how ISO 50001 concepts apply in real audits.</li>
           </ul>
         </article>
       </div>
@@ -414,33 +506,69 @@ body.cursor-hover .cursor-word{
       <div class="section-head">
         <div class="eyebrow">03 — Selected work</div>
         <h2>Projects with a purpose.</h2>
-        <p>Research, AI applications and analytics projects that reflect how I like to solve problems.</p>
+        <p>Business apps, research, AI applications and analytics projects that reflect how I like to solve problems.</p>
       </div>
       <div class="project-grid">
-        <article class="project">
-          <div class="project-num">01 / RESEARCH</div>
-          <h3>Flood Detection: Comparing Feature Selection Methods</h3>
-          <p>BSc capstone comparing ten hybrid, embedded, ensemble and filter feature-selection methods on a flood-detection dataset from Bangladesh. Supervised by Dr. Hossein Nematzadeh; defended August 2026 and being extended into a conference paper.</p>
-          <div class="tags"><span class="tag">Machine Learning</span><span class="tag">Feature Selection</span><span class="tag">Research</span></div>
-        </article>
-        <article class="project">
-          <div class="project-num">02 / LLM</div>
-          <h3>BrieflyAI — Document Summarizer</h3>
-          <p>A document summarization tool built during the Otech internship, using the Groq API and Llama 3.3 70B to turn long documents into concise, useful summaries.</p>
-          <div class="tags"><span class="tag">LLMs</span><span class="tag">Groq API</span><span class="tag">NLP</span></div>
-        </article>
-        <article class="project">
-          <div class="project-num">03 / NLP</div>
-          <h3>Mueen Chatbot Benchmarking & Sentiment Model</h3>
-          <p>Benchmarked Otech's Mueen chatbot to 88% accuracy, trained a sentiment model on 1.6M tweets with 77.83% accuracy, and deployed the analysis workflow with Streamlit.</p>
-          <div class="tags"><span class="tag">NLP</span><span class="tag">Streamlit</span><span class="tag">Model Evaluation</span></div>
-        </article>
-        <article class="project">
-          <div class="project-num">04 / ANALYTICS</div>
-          <h3>Telco Churn Analysis & CVM Dashboard</h3>
-          <p>Interactive churn-analysis dashboard for Omantel's CVM team paired with a targeted retention campaign designed around customer segmentation and risk.</p>
-          <div class="tags"><span class="tag">Data Analysis</span><span class="tag">Dashboards</span><span class="tag">Customer Analytics</span></div>
-        </article>
+        <button type="button" class="project" data-project="masar" aria-haspopup="dialog">
+          <div class="cover phone"><img src="assets/masar.jpg" alt="Masar Guidance home screen" loading="lazy"></div>
+          <div class="project-body">
+            <div class="project-num">01 / POWER APPS · LIVE AT OQGN</div>
+            <h3>Masar Guidance — Indoor Navigation App</h3>
+            <p>OQGN's main wayfinding app for its new headquarters, designed and built single-handedly.</p>
+            <div class="tags"><span class="tag">Power Apps</span><span class="tag">Power Automate</span><span class="tag">SharePoint</span></div>
+            <div class="more">View details →</div>
+          </div>
+        </button>
+        <button type="button" class="project" data-project="flood" aria-haspopup="dialog">
+          <div class="cover"><svg viewBox="0 0 400 190" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M0 140 Q50 120 100 140 T200 140 T300 140 T400 140 V190 H0Z" fill="#2F5FA8" opacity=".18"/><path d="M0 155 Q50 135 100 155 T200 155 T300 155 T400 155 V190 H0Z" fill="#2F5FA8" opacity=".28"/><g fill="#132A52"><rect x="120" y="70" width="18" height="60" rx="4"/><rect x="146" y="50" width="18" height="80" rx="4"/><rect x="172" y="85" width="18" height="45" rx="4" opacity=".35"/><rect x="198" y="40" width="18" height="90" rx="4"/><rect x="224" y="95" width="18" height="35" rx="4" opacity=".35"/><rect x="250" y="62" width="18" height="68" rx="4"/></g><g fill="#E58FB0"><circle cx="129" cy="58" r="5"/><circle cx="155" cy="38" r="5"/><circle cx="207" cy="28" r="5"/><circle cx="259" cy="50" r="5"/></g></svg></div>
+          <div class="project-body">
+            <div class="project-num">02 / RESEARCH</div>
+            <h3>Flood Detection: Comparing Feature Selection Methods</h3>
+            <p>BSc graduation project comparing ten feature-selection approaches for flood detection.</p>
+            <div class="tags"><span class="tag">Machine Learning</span><span class="tag">Feature Selection</span><span class="tag">Research</span></div>
+            <div class="more">View details →</div>
+          </div>
+        </button>
+        <button type="button" class="project" data-project="briefly" aria-haspopup="dialog">
+          <div class="cover"><svg viewBox="0 0 400 190" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect x="80" y="30" width="110" height="135" rx="12" fill="#fff" stroke="#c9d4e6"/><g fill="#c9d4e6"><rect x="96" y="50" width="78" height="7" rx="3"/><rect x="96" y="66" width="70" height="7" rx="3"/><rect x="96" y="82" width="78" height="7" rx="3"/><rect x="96" y="98" width="60" height="7" rx="3"/><rect x="96" y="114" width="74" height="7" rx="3"/><rect x="96" y="130" width="66" height="7" rx="3"/></g><path d="M205 98 h36" stroke="#C96488" stroke-width="4" stroke-linecap="round"/><path d="M234 88 l12 10 -12 10" fill="none" stroke="#C96488" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><rect x="258" y="62" width="74" height="72" rx="12" fill="#132A52"/><g fill="#fff"><rect x="270" y="80" width="50" height="7" rx="3"/><rect x="270" y="95" width="40" height="7" rx="3" opacity=".75"/><rect x="270" y="110" width="46" height="7" rx="3" opacity=".75"/></g></svg></div>
+          <div class="project-body">
+            <div class="project-num">03 / LLM</div>
+            <h3>BrieflyAI — Document Summarizer</h3>
+            <p>Turns long documents into short, useful summaries using the Groq API and Llama 3.3 70B.</p>
+            <div class="tags"><span class="tag">LLMs</span><span class="tag">Groq API</span><span class="tag">NLP</span></div>
+            <div class="more">View details →</div>
+          </div>
+        </button>
+        <button type="button" class="project" data-project="mueen" aria-haspopup="dialog">
+          <div class="cover"><svg viewBox="0 0 400 190" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect x="70" y="42" width="130" height="40" rx="14" fill="#fff" stroke="#c9d4e6"/><rect x="86" y="56" width="90" height="10" rx="4" fill="#c9d4e6"/><rect x="110" y="96" width="120" height="40" rx="14" fill="#2F5FA8"/><rect x="126" y="110" width="80" height="10" rx="4" fill="#fff" opacity=".8"/><circle cx="300" cy="95" r="48" fill="none" stroke="#e1e7f0" stroke-width="12"/><circle cx="300" cy="95" r="48" fill="none" stroke="#C96488" stroke-width="12" stroke-dasharray="265 302" stroke-linecap="round" transform="rotate(-90 300 95)"/><text x="300" y="104" text-anchor="middle" font-family="Georgia,serif" font-size="26" font-weight="700" fill="#132A52">88%</text></svg></div>
+          <div class="project-body">
+            <div class="project-num">04 / NLP</div>
+            <h3>Mueen Chatbot Benchmarking & Sentiment Model</h3>
+            <p>Benchmarked an enterprise chatbot to 88% accuracy and trained a sentiment model on 1.6M tweets.</p>
+            <div class="tags"><span class="tag">NLP</span><span class="tag">Streamlit</span><span class="tag">Model Evaluation</span></div>
+            <div class="more">View details →</div>
+          </div>
+        </button>
+        <button type="button" class="project" data-project="churn" aria-haspopup="dialog">
+          <div class="cover"><svg viewBox="0 0 400 190" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect x="60" y="28" width="280" height="140" rx="14" fill="#fff" stroke="#c9d4e6"/><path d="M80 140 L120 118 L160 126 L200 92 L240 100 L280 66 L320 74" fill="none" stroke="#2F5FA8" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M80 150 L120 140 L160 146 L200 128 L240 136 L280 116 L320 122" fill="none" stroke="#E58FB0" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="2 9"/><g fill="#132A52"><rect x="80" y="44" width="60" height="9" rx="4"/></g><g fill="#c9d4e6"><rect x="80" y="58" width="40" height="7" rx="3"/></g><circle cx="280" cy="66" r="6" fill="#C96488"/></svg></div>
+          <div class="project-body">
+            <div class="project-num">05 / ANALYTICS</div>
+            <h3>Telco Churn Analysis & CVM Dashboard</h3>
+            <p>Churn dashboard and a retention campaign for at-risk, high-value customers.</p>
+            <div class="tags"><span class="tag">Data Analysis</span><span class="tag">Dashboards</span><span class="tag">Customer Analytics</span></div>
+            <div class="more">View details →</div>
+          </div>
+        </button>
+        <button type="button" class="project" data-project="agents" aria-haspopup="dialog">
+          <div class="cover"><svg viewBox="0 0 400 190" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect x="70" y="50" width="96" height="96" rx="20" fill="#132A52"/><g fill="#fff"><rect x="90" y="74" width="56" height="8" rx="3"/><rect x="90" y="90" width="44" height="8" rx="3" opacity=".75"/><rect x="90" y="106" width="50" height="8" rx="3" opacity=".75"/></g><path d="M176 98 h48" stroke="#c9d4e6" stroke-width="4" stroke-dasharray="6 7" stroke-linecap="round"/><rect x="234" y="50" width="96" height="96" rx="20" fill="#fff" stroke="#c9d4e6"/><circle cx="282" cy="98" r="26" fill="#E58FB0" opacity=".25"/><path d="M270 98 l9 9 17-18" fill="none" stroke="#C96488" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+          <div class="project-body">
+            <div class="project-num">06 / AI AGENTS</div>
+            <h3>AI Proposal Agents</h3>
+            <p>Two AI agents: one writes business proposals, the other checks their quality.</p>
+            <div class="tags"><span class="tag">AI Agents</span><span class="tag">LLMs</span><span class="tag">Data Structuring</span></div>
+            <div class="more">View details →</div>
+          </div>
+        </button>
       </div>
     </div>
   </section>
@@ -457,17 +585,22 @@ body.cursor-hover .cursor-word{
           <div class="achievement-list">
             <div class="achievement"><b>01</b><span>Vice President, Computer Science & Mathematics Society — MCBS</span></div>
             <div class="achievement"><b>02</b><span>President, AI & ML Club — MCBS</span></div>
-            <div class="achievement"><b>03</b><span>Winner, Nudgeathon</span></div>
-            <div class="achievement"><b>04</b><span>Winner, NASA Space Apps Challenge</span></div>
+            <div class="achievement"><b>03</b><span>Co-organizer, IEEE Oman Students & Young Professionals Congress 2025 — MCBS</span></div>
+            <div class="achievement"><b>04</b><span>Published IEEE conference paper, "Face Detection and Emotion Recognition" (2026), from a TRC-funded project</span></div>
+            <div class="achievement"><b>05</b><span>1st Place, National Symposium 2025 — Al Zahra College for Women</span></div>
+            <div class="achievement"><b>06</b><span>1st Place, Nudgeathon — Ministry of Economy (2024), 1,000 OMR prize</span></div>
+            <div class="achievement"><b>07</b><span>Best World Connection Award, NASA International Space Apps Challenge — Ibra (2024)</span></div>
+            <div class="achievement"><b>08</b><span>NVIDIA Certificate of Competency, Fundamentals of Deep Learning (2025)</span></div>
           </div>
         </div>
         <div>
           <div class="eyebrow">Skills</div>
           <div class="skills">
-            <div class="skill"><h4>AI & Machine Learning</h4><p>Machine Learning · NLP · LLMs (Llama 3.3, Groq API) · Model Benchmarking</p></div>
-            <div class="skill"><h4>Data & Analytics</h4><p>Data Analysis · Power BI · Streamlit · Dashboarding</p></div>
-            <div class="skill"><h4>Programming</h4><p>Python</p></div>
-            <div class="skill"><h4>Communication</h4><p>Arabic (fluent) · English (fluent) · Technical writing · Presentations</p></div>
+            <div class="skill"><h4>Microsoft Power Platform</h4><p>Power Apps · Power Automate · Power BI (DAX, dashboards) · SharePoint Lists</p></div>
+            <div class="skill"><h4>AI & Machine Learning</h4><p>Machine Learning · NLP · LLMs (Llama 3.3, Groq API) · AI Agents · Image Processing & OCR · Model Benchmarking</p></div>
+            <div class="skill"><h4>Data & Analytics</h4><p>Data Analysis · SQL · Streamlit · Dashboarding · Data Mining</p></div>
+            <div class="skill"><h4>Programming & Tools</h4><p>Python · C · Java · HTML · SQL · Linux · Unity (basic, VR prototyping)</p></div>
+            <div class="skill"><h4>Communication</h4><p>Arabic (fluent) · English (fluent) · Turkish & Hindi (beginner) · Technical writing · Presentations</p></div>
           </div>
         </div>
       </div>
@@ -484,11 +617,13 @@ body.cursor-hover .cursor-word{
         </div>
                <div class="contact-links">
     <a class="contact-link" href="https://www.linkedin.com/in/abrar-mohammed-6218a729/" target="_blank" rel="noopener">
-  in &nbsp; View my LinkedIn ↗
+  in &nbsp; linkedin.com/in/abrar-mohammed-6218a729 ↗
 </a>
+    <a class="contact-link" href="mailto:abrar.sky174@gmail.com">✉ &nbsp; abrar.sky174@gmail.com</a>
+    <a class="contact-link" href="https://github.com/Abrar4455" target="_blank" rel="noopener">⌥ &nbsp; github.com/Abrar4455 ↗</a>
         </div>
 
-        <form class="contact-form" id="contactForm" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+        <form class="contact-form" id="contactForm" action="#">
           <label for="cf-name">Your name</label>
           <input id="cf-name" name="name" type="text" placeholder="Your name" required>
 
@@ -521,10 +656,24 @@ body.cursor-hover .cursor-word{
   </section>
 </main>
 
+<dialog class="pm" id="projectModal" aria-labelledby="pmTitle">
+  <button class="pm-close" type="button" aria-label="Close">×</button>
+  <div class="pm-cover" id="pmCover"></div>
+  <div class="pm-body">
+    <div class="project-num" id="pmNum"></div>
+    <h3 id="pmTitle"></h3>
+    <div class="pm-sec"><h4>The problem</h4><p id="pmProblem"></p></div>
+    <div class="pm-sec"><h4>What I built</h4><p id="pmBuilt"></p></div>
+    <div class="pm-sec"><h4>The result</h4><p id="pmResult"></p></div>
+    <div class="tags" id="pmTags"></div>
+    <p class="pm-note" id="pmNote"></p>
+  </div>
+</dialog>
+
 <footer>
   <div class="container footer-inner">
     <span>© 2026 <strong>Abrar</strong>. Built with curiosity and code.</span>
-    <span>AI · Data · Software</span>
+    <span><a href="https://www.linkedin.com/in/abrar-mohammed-6218a729/" target="_blank" rel="noopener" style="color:#fff">LinkedIn ↗</a> · AI · Data · Software</span>
   </div>
 </footer>
 
@@ -583,6 +732,43 @@ body.cursor-hover .cursor-word{
     cursorWord.style.left = `${mouseX}px`;
     cursorWord.style.top = `${mouseY}px`;
   });
+
+
+  /* Project details modal */
+  const PROJECTS = {"masar": {"problem": "Staff moving into OQGN's new headquarters needed a simple way to find their desks, colleagues, meeting rooms and the nearest emergency exits across two buildings.", "built": "A mobile Power Apps app, built end to end as sole developer: desk, person and meeting-room search, emergency exits, and step-by-step route guidance on floor maps. The data lives in SharePoint Lists and is kept up to date with Power Automate flows.", "result": "Live for all OQGN employees, opened through a QR code, with a user guide and video guide I produced.", "note": "Internal floor plans and employee data are kept private; only the home screen is shown here.", "num": "01 / POWER APPS · LIVE AT OQGN", "title": "Masar Guidance — Indoor Navigation App", "tags": ["Power Apps", "Power Automate", "SharePoint"]}, "flood": {"problem": "Flood-prediction datasets contain many variables, and not all of them help a model tell flood from no-flood conditions.", "built": "A systematic comparison of ten feature-selection approaches (filter, embedded, hybrid and ensemble) on a large flood dataset from Bangladesh, evaluated with cross-validation and several classifiers.", "result": "Showed that a model can keep strong accuracy while using noticeably fewer features. Supervised by Dr. Hossein Nematzadeh and being prepared for conference submission.", "note": "Detailed methods and results are held back until publication.", "num": "02 / RESEARCH", "title": "Flood Detection: Comparing Feature Selection Methods", "tags": ["Machine Learning", "Feature Selection", "Research"]}, "briefly": {"problem": "Reading long documents takes time when you only need the key points.", "built": "A document summarization tool powered by the Groq API and the Llama 3.3 70B language model, built during my Otech internship.", "result": "Long documents turned into short, readable summaries in seconds.", "note": "", "num": "03 / LLM", "title": "BrieflyAI — Document Summarizer", "tags": ["LLMs", "Groq API", "NLP"]}, "mueen": {"problem": "Otech needed to know how well its enterprise chatbot, Mueen, answers real questions.", "built": "An evaluation of the chatbot against defined criteria, a sentiment-analysis model trained on 1.6 million tweets, and an analysis pipeline deployed with Streamlit.", "result": "Chatbot benchmarked at 88% accuracy; sentiment model reached 77.8% accuracy.", "note": "", "num": "04 / NLP", "title": "Mueen Chatbot Benchmarking & Sentiment Model", "tags": ["NLP", "Streamlit", "Model Evaluation"]}, "churn": {"problem": "Telecom companies lose revenue when valuable customers leave without warning.", "built": "A churn analysis on a telecom customer dataset with an interactive dashboard, plus a retention campaign targeting at-risk, high-value segments.", "result": "Clear view of who is likely to leave and why, presented to the Omantel CVM team.", "note": "Company data is not shown; the cover is an illustration.", "num": "05 / ANALYTICS", "title": "Telco Churn Analysis & CVM Dashboard", "tags": ["Data Analysis", "Dashboards", "Customer Analytics"]}, "agents": {"problem": "Writing business proposals by hand is slow and quality varies from one proposal to the next.", "built": "A two-agent AI design: one agent drafts proposals and a second agent reviews their quality, grounded in past proposals organised as won, pending or lost.", "result": "A clear, reusable foundation for faster, more consistent proposals.", "note": "", "num": "06 / AI AGENTS", "title": "AI Proposal Agents", "tags": ["AI Agents", "LLMs", "Data Structuring"]}};
+  const pm = document.getElementById('projectModal');
+  document.querySelectorAll('.project[data-project]').forEach(card => {
+    card.addEventListener('click', () => {
+      const d = PROJECTS[card.dataset.project]; if (!d || !pm) return;
+      const cover = card.querySelector('.cover');
+      const pc = document.getElementById('pmCover');
+      pc.className = 'pm-cover' + (cover.classList.contains('phone') ? ' phone' : '');
+      pc.innerHTML = cover.innerHTML;
+      document.getElementById('pmNum').textContent = d.num;
+      document.getElementById('pmTitle').textContent = d.title;
+      document.getElementById('pmProblem').textContent = d.problem;
+      document.getElementById('pmBuilt').textContent = d.built;
+      document.getElementById('pmResult').textContent = d.result;
+      document.getElementById('pmNote').textContent = d.note || '';
+      document.getElementById('pmTags').innerHTML = d.tags.map(t => '<span class="tag">'+t+'</span>').join('');
+      if (typeof pm.showModal === 'function') pm.showModal(); else pm.setAttribute('open','');
+    });
+  });
+  if (pm) {
+    pm.querySelector('.pm-close').addEventListener('click', () => pm.close());
+    pm.addEventListener('click', e => { if (e.target === pm) pm.close(); });
+  }
+
+  /* Contact form: opens an email to Abrar */
+  const cform = document.getElementById('contactForm');
+  if (cform) {
+    cform.addEventListener('submit', e => {
+      e.preventDefault();
+      const v = id => document.getElementById(id).value.trim();
+      const body = 'Name: ' + v('cf-name') + '\nPreferred contact: ' + v('cf-method') + '\nDetails: ' + v('cf-contact') + '\nGitHub: ' + (v('cf-github') || 'Not provided');
+      window.location.href = 'mailto:abrar.sky174@gmail.com?subject=' + encodeURIComponent('Portfolio contact from ' + v('cf-name')) + '&body=' + encodeURIComponent(body);
+    });
+  }
 
   /* AI neural network animation */
   const neuralCanvas = document.getElementById('neuralCanvas');
